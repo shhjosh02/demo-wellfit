@@ -1,0 +1,63 @@
+.login-view { min-height: 100vh; display: grid; grid-template-rows: 165px 1fr; background: #fff; color: #111113; }
+.login-visual { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-height: 165px; overflow: hidden; padding: 14px 20px; color: #fff; background: linear-gradient(180deg, rgb(13 13 15 / 48%), rgb(13 13 15 / 24%) 42%, rgb(13 13 15 / 78%)), url('/media/sala-pesas.webp') center 35% / cover; }
+.login-visual__back { align-self: flex-start; display: inline-flex; align-items: center; gap: 7px; color: #fff; font-size: 12px; }
+.login-badge { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgb(255 255 255 / 24%); border-radius: 999px; padding: 7px 10px; background: rgb(255 255 255 / 12%); backdrop-filter: blur(10px); font: 500 10px var(--f-mono); }
+.login-badge .sq { --c: var(--wf-orange); }
+.login-badge__desktop { display: none; }
+.login-badge__mobile { display: inline; }
+.login-visual__copy, .login-stats { display: none; }
+.login-visual__mobile-brand { display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 700; }
+.login-visual__mobile-brand .brand-mark { width: 30px; height: 30px; border-color: rgb(255 255 255 / 26%); }
+.login-form { min-height: calc(100svh - 165px); display: flex; flex-direction: column; align-items: stretch; padding: 24px 20px 30px; background: #fff; }
+.login-form__top { display: none; }
+.login-brand { display: inline-flex; align-items: center; gap: 10px; color: #111113; }
+.login-brand .brand-mark { width: 40px; height: 40px; border-color: var(--line); }
+.login-brand strong { display: block; font: italic 800 20px/.9 var(--f-display); }
+.login-brand small { display: block; margin-top: 5px; color: var(--muted); font: 500 8px var(--f-mono); letter-spacing: .08em; }
+.login-back { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; }
+.login-form__content { width: 100%; max-width: 430px; margin: 0 auto; padding: 0; }
+.login-kicker { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 7px 10px; color: var(--muted); background: #fbfbf8; font: 500 9px var(--f-mono); letter-spacing: .07em; }
+.login-form h1 { margin: 18px 0 9px; font: italic 800 clamp(44px, 13vw, 68px)/.88 var(--f-display); text-transform: uppercase; letter-spacing: -.02em; }
+.login-form h1 em { color: var(--wf-orange); font-style: inherit; }
+.login-form__intro { max-width: 390px; margin: 0 0 18px; color: #666971; font-size: 13px; line-height: 1.5; }
+.login-form form { display: grid; }
+.login-form label { margin: 12px 0 6px; color: #33343a; font-size: 12px; font-weight: 700; }
+.login-form input { width: 100%; height: 48px; border: 1px solid #dedfe3; border-radius: 8px; padding: 0 12px; background: #fff; outline: 0; }
+.login-form input:focus { border-color: var(--wf-orange); box-shadow: 0 0 0 3px rgb(255 94 0 / 10%); }
+.login-password { display: grid; grid-template-columns: 1fr 48px; align-items: center; border: 1px solid #dedfe3; border-radius: 8px; }
+.login-password:focus-within { border-color: var(--wf-orange); box-shadow: 0 0 0 3px rgb(255 94 0 / 10%); }
+.login-password input { border: 0; }
+.login-password input:focus { box-shadow: none; }
+.login-password button { height: 48px; display: grid; place-items: center; color: var(--muted); }
+.login-error { margin: 10px 0 0; color: #b42318; font-size: 13px; }
+.login-submit { min-height: 50px; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 18px; border-radius: 8px; background: var(--wf-orange); color: #fff; font-weight: 700; }
+.login-submit:disabled { opacity: .65; }
+.login-copyright { display: block; margin-top: 20px; color: #858790; font-size: 10px; }
+
+@media (min-width: 861px) {
+  .login-view { min-height: 100vh; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); grid-template-rows: 1fr; }
+  .login-form { grid-column: 1; grid-row: 1; min-height: 100vh; padding: 30px clamp(36px, 5vw, 78px); }
+  .login-form__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+  .login-form__content { margin: auto; padding: 26px 0; }
+  .login-form h1 { margin-top: 20px; font-size: clamp(52px, 5.3vw, 76px); }
+  .login-form__intro { margin-bottom: 22px; font-size: 14px; }
+  .login-form label { margin-top: 14px; }
+  .login-copyright { margin-top: 24px; }
+  .login-visual { grid-column: 2; grid-row: 1; justify-content: space-between; gap: 24px; min-height: 100vh; padding: 42px clamp(30px, 5vw, 76px); background: linear-gradient(180deg, rgb(13 13 15 / 35%), rgb(13 13 15 / 52%) 48%, rgb(13 13 15 / 86%)), url('/media/sala-pesas.webp') center 35% / cover; }
+  .login-visual__back, .login-visual__mobile-brand { display: none; }
+  .login-badge__desktop { display: inline; }
+  .login-badge__mobile { display: none; }
+  .login-visual__copy { display: block; max-width: 610px; margin: auto 0 10px; }
+  .login-visual__copy h2 { margin: 0; font: italic 800 clamp(42px, 5vw, 72px)/.94 var(--f-display); text-transform: uppercase; }
+  .login-visual__copy h2 em { color: var(--wf-orange); font-style: inherit; }
+  .login-visual__copy p { max-width: 420px; margin: 14px 0 0; color: rgb(255 255 255 / 82%); font-size: 14px; }
+  .login-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; border-top: 1px solid #ffffff26; padding-top: 18px; }
+  .login-stats span { display: grid; gap: 3px; }
+  .login-stats strong { font: 700 20px var(--f-mono); }
+  .login-stats small { color: rgb(255 255 255 / 72%); font-size: 11px; }
+}
+
+@media (max-width: 420px) {
+  .login-form { padding-top: 22px; }
+  .login-form h1 { font-size: 47px; }
+}

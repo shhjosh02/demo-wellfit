@@ -1,0 +1,165 @@
+.wf-site {
+  min-height: 100vh;
+  overflow: clip;
+  background: var(--night);
+  color: #fff;
+}
+
+.brand-mark {
+  display: inline-grid;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 50%;
+  background: #fff;
+}
+.brand-mark img { width: 100%; height: 100%; object-fit: cover; }
+.brand-mark--compact { width: 32px; height: 32px; }
+
+.wf-brand { display: flex; flex: none; align-items: center; gap: 9px; }
+.wf-brand strong { display: block; font: italic 800 20px/.85 var(--f-display); letter-spacing: .02em; }
+.wf-brand small { display: block; margin-top: 4px; color: var(--wf-silver); font: 500 8px var(--f-mono); letter-spacing: .12em; }
+.wf-nav__links a { transition: color .2s ease; }
+.wf-nav__links a:hover { color: #fff; }
+
+.wf-nav__cta,
+.wf-button--orange {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--wf-orange);
+  color: #fff;
+  font-weight: 700;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.wf-nav__cta > span,
+.wf-button--orange > span,
+.wf-button--orange > svg { position: relative; z-index: 1; }
+.wf-nav__cta::after,
+.wf-button--orange::after {
+  position: absolute;
+  z-index: 0;
+  top: -50%;
+  bottom: -50%;
+  left: -70%;
+  width: 55%;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.5) 50%, transparent 75%);
+  content: "";
+  pointer-events: none;
+  animation: wf-shimmer 3s ease-in-out infinite;
+}
+.wf-nav__cta:hover,
+.wf-button--orange:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgb(255 94 0 / 42%);
+}
+@keyframes wf-shimmer {
+  0%, 74% { transform: translateX(-160%) skewX(-15deg); opacity: 0; }
+  76% { opacity: 1; }
+  100% { transform: translateX(360%) skewX(-15deg); opacity: 0; }
+}
+
+.wf-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  text-align: center;
+  background:
+    linear-gradient(180deg, #0D0D0F 0%, #0D0D0Fd9 34%, #0D0D0F88 68%, #0D0D0Ff2 100%),
+    url('/media/hero-wellfit.webp') center 30% / cover,
+    var(--night);
+}
+.wf-hero::before {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, transparent 0 57%, #C69C4518 61%, #FF5E00bb 66.5%, #C69C45cc 68%, transparent 70%);
+  box-shadow: 0 0 120px 12px #FF5E0030;
+  content: "";
+  opacity: .8;
+  pointer-events: none;
+  translate: -50% -50%;
+}
+.wf-hero::after {
+  position: absolute;
+  z-index: -1;
+  top: 28%;
+  left: 50%;
+  width: min(1100px, 130vw);
+  height: 54%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #FF5E001c 0%, #C69C4510 42%, transparent 72%);
+  content: "";
+  filter: blur(32px);
+  pointer-events: none;
+  translate: -50% -50%;
+}
+
+.wf-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  border: 1px solid rgb(255 255 255 / 22%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 10%);
+  backdrop-filter: blur(8px);
+}
+.wf-pill .sq { --c: var(--wf-orange); }
+
+.wf-button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.wf-button--orange { box-shadow: 0 10px 30px rgb(255 94 0 / 38%); }
+.wf-button--ghost { border: 1px solid rgb(255 255 255 / 34%); background: rgb(255 255 255 / 8%); backdrop-filter: blur(8px); }
+
+.wf-eyebrow { color: var(--wf-orange); font: 600 11px var(--f-mono); text-transform: uppercase; letter-spacing: .09em; }
+.wf-section-heading { padding: 0 var(--pad); }
+.wf-section-heading > span { color: var(--wf-silver); font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .08em; }
+.wf-section-heading h2 { max-width: 760px; margin: 8px 0 0; font: italic 800 clamp(34px, 6vw, 64px)/.92 var(--f-display); text-transform: uppercase; }
+.wf-catalog-error { margin: 18px var(--pad); color: #ff9a67; }
+
+.challenge-calculator { display: grid; gap: 12px; align-items: center; margin: 18px 0; padding: 14px; border: 1px solid rgb(255 255 255 / 16%); border-radius: 12px; background: rgb(255 255 255 / 5%); }
+.challenge-ring { position: relative; }
+.challenge-ring svg { width: 100%; transform: rotate(-90deg); }
+.challenge-ring circle { fill: none; stroke-width: 10; }
+.challenge-ring__track { stroke: rgb(255 255 255 / 10%); }
+.challenge-ring__fill { stroke: var(--wf-green); stroke-linecap: round; stroke-dasharray: 553; stroke-dashoffset: 553; }
+.challenge-ring > div { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+.challenge-ring strong { font: italic 800 38px/.9 var(--f-display); }
+.challenge-controls label { display: block; margin: 7px 0 4px; color: var(--wf-silver); font-size: 11px; }
+.challenge-controls select, .challenge-controls input { width: 100%; }
+.challenge-controls select { min-width: 0; border: 1px solid rgb(255 255 255 / 18%); border-radius: 7px; padding: 7px; background: var(--surface-dark); }
+.challenge-controls input { accent-color: var(--wf-green); }
+.challenge-result { display: grid; }
+.challenge-result small { color: var(--wf-silver); }
+.challenge-result strong { color: var(--wf-green); }
+
+.wf-footer { display: grid; gap: 12px; padding: 30px var(--pad); border-top: 1px solid rgb(255 255 255 / 12%); color: var(--wf-silver); font-size: 12px; }
+.wf-footer > div, .wf-footer > span { display: flex; align-items: center; gap: 8px; }
+.wf-footer > div strong { color: #fff; }
+
+.empty-state { display: grid; gap: 3px; padding: 18px; border: 1px dashed var(--line); border-radius: 8px; color: var(--muted); }
+.empty-state strong { color: var(--ink); }
+.status-tag, .origin-tag { display: inline-flex; align-items: center; gap: 7px; font: 500 11px var(--f-mono); }
+.toast-bar { position: fixed; z-index: 120; left: 50%; bottom: 20px; width: min(420px, calc(100% - 24px)); display: flex; align-items: center; justify-content: space-between; gap: 12px; transform: translateX(-50%); border: 1px solid rgb(255 255 255 / 12%); border-radius: 10px; padding: 12px 14px; background: var(--ink); color: var(--on-ink); box-shadow: 0 12px 40px rgb(0 0 0 / 20%); }
+.toast-bar button { color: var(--wf-orange); font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wf-nav__cta::after, .wf-button--orange::after { display: none; animation: none; }
+  .wf-nav__cta, .wf-button--orange { transition: none; }
+}

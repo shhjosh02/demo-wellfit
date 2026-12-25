@@ -1,0 +1,311 @@
+@media (max-width: 860px) {
+  .wf-nav {
+    position: absolute;
+    z-index: 30;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    height: 64px;
+    align-items: center;
+    gap: 10px;
+    padding: 0 var(--pad);
+  }
+  .wf-brand strong { font-size: 18px; }
+  .wf-brand small { font-size: 7.5px; }
+  .wf-crm-link { display: none; }
+  .wf-nav__cta {
+    margin-left: auto;
+    border-radius: 999px;
+    padding: 9px 14px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .wf-menu {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: none;
+    place-items: center;
+    color: #fff;
+    border: 1px solid rgb(255 255 255 / 22%);
+    border-radius: 50%;
+  }
+  .wf-nav__links { display: none; }
+  .wf-nav__links.is-open {
+    position: absolute;
+    top: 62px;
+    left: var(--pad);
+    right: var(--pad);
+    display: grid;
+    gap: 4px;
+    padding: 12px;
+    border: 1px solid rgb(255 255 255 / 16%);
+    border-radius: 14px;
+    background: rgb(13 13 15 / 96%);
+    backdrop-filter: blur(14px);
+  }
+  .wf-nav__links.is-open a { padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+  .wf-nav__crm-mobile {
+    margin-top: 6px;
+    border: 1px solid rgb(255 255 255 / 22%);
+    text-align: center;
+    font-weight: 700;
+  }
+
+  /* HERO 100svh EXACTO: entra completo sin recortes */
+  .wf-hero {
+    min-height: 100svh;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 76px var(--pad) 16px;
+  }
+  .wf-hero::before { top: 44%; width: 118vw; }
+  .wf-hero__copy { position: relative; z-index: 2; margin: auto 0; }
+  .wf-pill { flex-wrap: wrap; padding: 6px 12px; border-radius: 14px; font-size: 11px; line-height: 1.35; }
+  .wf-hero h1 { margin: 14px 0 10px; font-size: clamp(36px, 10.6vw, 52px); line-height: .92; }
+  .wf-hero__copy p { margin: 0 auto 18px; color: #e2e2df; font-size: 14px; line-height: 1.45; }
+  .wf-hero__actions { display: grid; gap: 10px; max-width: 340px; margin: 0 auto; }
+  .wf-button--orange { width: 100%; padding: 14px 20px; font-size: 15px; }
+  .wf-button--ghost { width: 100%; min-height: 42px; padding: 10px 16px; font-size: 13px; }
+
+  .wf-glass-cards {
+    position: relative;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr 1fr;
+    gap: 8px;
+    width: 100%;
+  }
+  .wf-glass-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 76px;
+    padding: 10px 6px;
+    border: 1px solid rgb(255 255 255 / 18%);
+    border-radius: 12px;
+    background: rgb(255 255 255 / 9%);
+    backdrop-filter: blur(12px);
+    text-align: center;
+  }
+  .wf-glass-card:nth-child(3) {
+    order: 2;
+    border-color: rgb(255 94 0 / 55%);
+    background: linear-gradient(160deg, #FF5E0038, rgb(255 255 255 / 10%));
+  }
+  .wf-glass-card:nth-child(1) { order: 1; }
+  .wf-glass-card:nth-child(2) { order: 3; }
+  .wf-glass-card:nth-child(4),
+  .wf-glass-card:nth-child(5) { display: none; }
+  .wf-glass-card small { color: var(--wf-silver); font: 500 8px/1.2 var(--f-mono); letter-spacing: .04em; }
+  .wf-glass-card strong { font-size: 18px; line-height: 1.1; }
+  .wf-glass-card:nth-child(3) strong { font-size: 22px; }
+
+  /* METODOLOGÍA MÓVIL */
+  .wf-method {
+    display: grid;
+    gap: 24px;
+    padding: 48px var(--pad);
+    border-top: 1px solid rgb(255 255 255 / 10%);
+    background: var(--surface-dark);
+  }
+  .wf-method h2 { margin: 8px 0 20px; font: italic 800 clamp(34px, 9.5vw, 48px)/.92 var(--f-display); text-transform: uppercase; }
+  .wf-method-rail { position: relative; display: grid; grid-template-columns: 1fr; gap: 6px; }
+  .wf-method-rail__track { position: absolute; z-index: 0; top: 26px; bottom: 26px; left: 15px; width: 2px; background: rgb(255 255 255 / 16%); }
+  .wf-method-rail__track i { position: absolute; inset: 0; display: block; background: var(--wf-orange); transform: scaleY(0); transform-origin: center top; }
+  .wf-method-rail article {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 3px 12px;
+    min-height: 78px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    padding: 10px 12px 10px 0;
+    transition: border-color .2s, background .2s;
+  }
+  .wf-method-rail__number {
+    grid-row: 1 / 3;
+    display: grid;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 20%);
+    border-radius: 50%;
+    background: var(--surface-dark);
+    color: var(--wf-silver);
+    font-size: 11px;
+    transition: border-color .2s, color .2s, box-shadow .2s;
+  }
+  .wf-method-rail article strong { font: italic 800 20px/1 var(--f-display); text-transform: uppercase; }
+  .wf-method-rail article small { color: var(--wf-silver); font-size: 12.5px; }
+  .wf-method-rail article.is-active { border-color: rgb(255 94 0 / 35%); background: rgb(255 94 0 / 6%); }
+  .wf-method-rail article.is-active .wf-method-rail__number { border-color: var(--wf-orange); color: #fff; box-shadow: 0 0 15px rgb(255 94 0 / 34%); }
+  .wf-method-photo { width: 100%; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 14px; }
+  .wf-method-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 15%; }
+
+  /* PROGRAMAS MÓVIL: stack vertical estilo Nike x NBA con foto tenue de fondo */
+  .wf-programs { padding: 48px 0 28px; overflow-x: clip; }
+  .program-nba-stack {
+    display: grid;
+    gap: 28px;
+    margin-top: 24px;
+    padding: 10px var(--pad) 24px;
+  }
+  .program-nba-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 70svh;
+    overflow: hidden;
+    border: 1px solid rgb(255 255 255 / 15%);
+    border-radius: 16px;
+    background: #141417;
+    transform-origin: center center;
+    will-change: transform;
+  }
+  .program-nba-card__bg {
+    position: absolute;
+    z-index: 0;
+    inset: -6%;
+    pointer-events: none;
+  }
+  .program-nba-card__bg img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 20%;
+    opacity: .44;
+  }
+  .program-nba-card__bg::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgb(13 13 15 / 35%) 0%, rgb(13 13 15 / 72%) 42%, rgb(13 13 15 / 93%) 100%);
+    content: "";
+  }
+  .program-nba-card__top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 16px 0;
+  }
+  .program-nba-card__eyebrow {
+    color: var(--program);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .09em;
+  }
+  .program-nba-card__switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 6px;
+    border: 1px solid rgb(255 255 255 / 22%);
+    border-radius: 999px;
+    background: rgb(13 13 15 / 54%);
+    backdrop-filter: blur(10px);
+    font-size: 10px;
+    color: #fff;
+  }
+  .program-nba-card__switcher button {
+    display: grid;
+    width: 26px;
+    height: 26px;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+  }
+  .program-nba-card__body {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 56px 18px 20px;
+  }
+  .program-nba-card__body h3 {
+    margin: 0;
+    color: var(--program);
+    font: italic 800 42px/.9 var(--f-display);
+    text-transform: uppercase;
+    text-shadow: 0 4px 20px rgb(0 0 0 / 55%);
+  }
+  .program-nba-card__body > p {
+    margin: 0;
+    color: #e6e6e3;
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+  .program-nba-card__enrollment {
+    align-self: flex-start;
+    border: 1px solid color-mix(in srgb, var(--program) 55%, transparent);
+    border-radius: 999px;
+    padding: 5px 11px;
+    background: rgb(13 13 15 / 55%);
+    color: var(--program);
+    font: 500 10.5px var(--f-mono);
+  }
+  .program-nba-card__benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: 2px 0;
+    padding: 0;
+  }
+  .program-nba-card__benefits li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 9px;
+    border: 1px solid rgb(255 255 255 / 12%);
+    border-radius: 999px;
+    background: rgb(13 13 15 / 55%);
+    color: #e6e6e3;
+    font-size: 11.5px;
+  }
+  .program-nba-card__benefits .sq { background: var(--program); }
+  .program-nba-card__plans {
+    display: grid;
+    margin-top: 4px;
+    border-top: 1px dashed rgb(255 255 255 / 22%);
+  }
+  .program-nba-card__plans a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px dashed rgb(255 255 255 / 16%);
+    font-size: 13.5px;
+  }
+  .program-nba-card__price {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    white-space: nowrap;
+  }
+  .program-nba-card__price s { color: var(--wf-silver); font-size: 12px; }
+  .program-nba-card__price strong { color: #fff; font-size: 14px; }
+  .program-nba-card__price b { color: var(--program); font-family: var(--f-ui); font-size: 12px; }
+  .wf-button--program {
+    width: 100%;
+    margin-top: 6px;
+    padding: 13px 18px;
+    background: var(--program);
+    color: var(--program-on, #fff);
+    font-size: 14px;
+  }
+  .challenge-calculator { grid-template-columns: 108px 1fr; }
+}
